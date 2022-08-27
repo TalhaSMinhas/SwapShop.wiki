@@ -24,7 +24,9 @@ Sequence Diagram
 
 ***
  Deployment Diagram
-![deployment diagram](https://user-images.githubusercontent.com/98707245/187045695-bbff95bc-30db-423c-adfb-4cb6113bd3e3.png)
+![deployment diagram](https://user-images.githubusercontent.com/98707245/187045936-c79fb8ac-f0b4-4464-bc21-eb8fc8736ac2.png)
+
+
 # Scenarios
 Use Case Diagram
 ![use case diagram](https://user-images.githubusercontent.com/98707245/187045717-67c99e05-462c-40af-94eb-f2dcec239143.png)
